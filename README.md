@@ -121,4 +121,5 @@ For detailed results, figures, and analysis, see:
 **Team 03 — Data Science Lab, ETH Zurich**  
 *Stephen Marcou* · *Mabel Wylie*  
 **Supervision:** Laura Laurenti · Irene Cannistraci
-```
+
+Disclosure: GenAI used to generate README
